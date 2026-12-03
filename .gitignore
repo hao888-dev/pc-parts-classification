@@ -1,0 +1,4 @@
+pc_parts/
+*.zip
+.ipynb_checkpoints/
+__pycache__/

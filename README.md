@@ -6,7 +6,7 @@ Phân loại ảnh linh kiện máy tính (cpu, gpu, ram, hdd, mouse, keyboard, 
 và **5 mô hình học máy cổ điển**. Không dùng mô hình huấn luyện sẵn: mọi mô hình đều được huấn luyện từ đầu.
 
 - **Dữ liệu:** [PC Parts Images Dataset](https://www.kaggle.com/datasets/asaniczka/pc-parts-images-dataset-classification) (Kaggle), 3.279 ảnh, 14 lớp
-- **Notebook Kaggle:** https://www.kaggle.com/code/[tài-khoản]/pc-parts-classification
+- **Notebook Kaggle:** https://www.kaggle.com/code/nguyenchihao2005/pc-parts-classification
 
 ## Quy trình
 
